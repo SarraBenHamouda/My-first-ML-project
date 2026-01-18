@@ -1,6 +1,6 @@
-# My First Machine Learning Workshop 🚀
+# My Machine Learning Workshop 🚀
 
-This repository contains my **first hands-on Machine Learning project**, created while following a beginner-friendly tutorial.
+This repository contains my **Machine Learning project**, created while following a beginner-friendly tutorial.
 
 I am a **Software Engineering student**, and this project shows my interest in **Machine Learning and AI**, and my effort to continuously improve my technical skills while waiting for an internship opportunity.
 
